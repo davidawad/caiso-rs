@@ -1,0 +1,5 @@
+CAISO day-ahead LMP, $/MWh
+start (UTC)       node                  LMP  energy congestion  losses     GHG
+2026-11-10 08:00  TH_NP15_GEN-APND    46.18   25.74       0.00   -0.61   21.48
+2026-11-10 08:00  TH_SP15_GEN-APND    47.62   25.74      -0.30   -0.70   21.48
+2026-11-10 08:00  TH_ZP26_GEN-APND    64.90   25.74       0.00   -1.79   21.48

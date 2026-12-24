@@ -1,5 +1,11 @@
 # caiso-rs
 
+Read California's wholesale power prices, demand and fuel mix from Rust with no API key.
+
+![Day-ahead prices and their components from an invented file](docs/showcase/showcase.png)
+
+*Real output on invented sample data; more in [docs/showcase.md](docs/showcase.md).*
+
 Async Rust client for CAISO's public data, no API key needed:
 
 - the **OASIS** `SingleZip` API (`oasis.caiso.com/oasisapi/SingleZip`): day-ahead,
@@ -174,6 +180,10 @@ workstation. Earlier curl-only observations that still hold:
 
 Offline suites: 42 unit + 18 client (scripted local server: pacing, 429/5xx/timeout retries,
 chunking, redirect) + 10 fixture + 4 doctests. Nothing is feature-gated: every method passed.
+
+## Related crates
+
+No crate on crates.io covers CAISO. Checked on crates.io 2026-12-24.
 
 ## Terms, attribution and notices
 

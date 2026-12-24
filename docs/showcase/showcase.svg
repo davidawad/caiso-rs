@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="914" height="216" font-family="Menlo, Monaco, Courier New, monospace" font-size="18">
+<rect width="914" height="216" rx="12" fill="#1e2127"/>
+<circle cx="28" cy="26" r="7" fill="#ff5f56"/><circle cx="52" cy="26" r="7" fill="#ffbd2e"/><circle cx="76" cy="26" r="7" fill="#27c93f"/>
+<text x="28" y="66" fill="#7f848e" xml:space="preserve">$ cargo run -q --example showcase</text>
+<text x="28" y="92" fill="#d7dae0" xml:space="preserve">CAISO day-ahead LMP, $/MWh</text>
+<text x="28" y="118" fill="#d7dae0" xml:space="preserve">start (UTC)       node                  LMP  energy congestion  losses     GHG</text>
+<text x="28" y="144" fill="#d7dae0" xml:space="preserve">2026-11-10 08:00  TH_NP15_GEN-APND    46.18   25.74       0.00   -0.61   21.48</text>
+<text x="28" y="170" fill="#d7dae0" xml:space="preserve">2026-11-10 08:00  TH_SP15_GEN-APND    47.62   25.74      -0.30   -0.70   21.48</text>
+<text x="28" y="196" fill="#d7dae0" xml:space="preserve">2026-11-10 08:00  TH_ZP26_GEN-APND    64.90   25.74       0.00   -1.79   21.48</text>
+</svg>
